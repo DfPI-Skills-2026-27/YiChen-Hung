@@ -1,0 +1,30 @@
+{
+  "current_cycle": {
+    "remaining": 6.3,
+    "progress": 0.366,
+    "live_metrics": {
+      "hand_span": 0.45375990867614746,
+      "wrist_vel": 95.21308898925781,
+      "vertical_zone": "LOW",
+      "symmetry": 0.9491718411445618
+    }
+  },
+  "rooms": [
+    {
+      "id": 1,
+      "timestamp": 1794327638.07,
+      "room_type": "GARAGE",
+      "meta": {
+        "name": "Craft Workshop Garage",
+        "color": "#6c757d"
+      },
+      "matched_photo": "Images/2-piece barbecue tools set, stainless steel.jpg",
+      "kinematics": {
+        "avg_hand_span": 0.5,
+        "avg_velocity": 478.1,
+        "symmetry": 0.82,
+        "dominant_height": "LOW"
+      }
+    }
+  ]
+}
